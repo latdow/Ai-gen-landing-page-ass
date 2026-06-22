@@ -1,0 +1,18 @@
+can you help me to generate a simple ai generated landing page with simple css and semantic html?
+I designed a complete responsive landing page for out-of-school children in Nigeria with:
+
+* Semantic HTML
+* Simple CSS
+* Hero section
+* Statistics section
+* Solutions section
+* Donation CTA
+* Mobile responsiveness
+* NGO/education-focused design
+
+You can now copy the code into:
+
+* `index.html`
+* or CodePen / VS Code / Replit
+
+and customize it further for your project.
